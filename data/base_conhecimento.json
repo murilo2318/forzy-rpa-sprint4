@@ -1,0 +1,46 @@
+{
+  "_aviso": "Procedimentos copiados do Forzy Sprint 3 (analytics/nlp_summary.py) e cadastro de ativos (providers/equipamento_provider.py).",
+  "fonte": "Forzy Sprint 3 - nlp_summary.py (recomendações e prazos)",
+  "procedimentos": {
+    "critico": {
+      "temp_c": "Reduzir carga imediatamente e inspecionar sistema de ventilacao/refrigeracao. Risco de dano ao isolamento.",
+      "vibracao_mms": "Parar o motor e inspecionar rolamentos e alinhamento do eixo. Vibracao em nivel de falha iminente.",
+      "corrente_a": "Verificar sobrecarga mecanica e conexoes eletricas. Corrente acima do limite de projeto."
+    },
+    "atencao": {
+      "temp_c": "Monitorar temperatura de perto e checar ventilacao nas proximas horas.",
+      "vibracao_mms": "Agendar inspecao preventiva de rolamentos. Tendencia de vibracao em elevacao.",
+      "corrente_a": "Acompanhar consumo de corrente; avaliar condicao de carga do equipamento."
+    }
+  },
+  "prazo": {
+    "critico": "em ate 24h",
+    "atencao": "nos proximos dias"
+  },
+  "ativos": {
+    "MTR-001": {
+      "modelo": "WEG W22 160L",
+      "fabricante": "WEG",
+      "local": "Planta A — Linha 1",
+      "status": "Operacional"
+    },
+    "MTR-002": {
+      "modelo": "Siemens 1LE1 200L",
+      "fabricante": "Siemens",
+      "local": "Planta A — Linha 2",
+      "status": "Em Manutenção"
+    },
+    "MTR-003": {
+      "modelo": "WEG W22 200L",
+      "fabricante": "WEG",
+      "local": "Planta A — Linha 3",
+      "status": "Operacional"
+    },
+    "MTR-004": {
+      "modelo": "ABB M2BAX 200MLA",
+      "fabricante": "ABB",
+      "local": "Planta B — Compressores",
+      "status": "Operacional"
+    }
+  }
+}

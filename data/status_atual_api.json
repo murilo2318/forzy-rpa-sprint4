@@ -1,0 +1,90 @@
+[
+  {
+    "equipamento_id": "MTR-001",
+    "modelo": "WEG W22 160L",
+    "local": "Planta A — Linha 1",
+    "estado": "saudavel",
+    "severidade": 0,
+    "recomendacao": null,
+    "prazo": null,
+    "desvios": [],
+    "timestamp": "2026-11-27 03:06",
+    "evento_id": null,
+    "evento_estado": null,
+    "aguardando_atuacao_humana": false
+  },
+  {
+    "equipamento_id": "MTR-002",
+    "modelo": "Siemens 1LE1 200L",
+    "local": "Planta A — Linha 2",
+    "estado": "manutencao",
+    "severidade": 0,
+    "recomendacao": null,
+    "prazo": null,
+    "desvios": [],
+    "timestamp": "2026-11-27 03:06",
+    "evento_id": null,
+    "evento_estado": null,
+    "aguardando_atuacao_humana": false
+  },
+  {
+    "equipamento_id": "MTR-003",
+    "modelo": "WEG W22 200L",
+    "local": "Planta A — Linha 3",
+    "estado": "atencao",
+    "severidade": 1,
+    "recomendacao": "Acompanhar consumo de corrente; avaliar condicao de carga do equipamento.",
+    "prazo": "nos proximos dias",
+    "desvios": [
+      {
+        "campo": "temp_c",
+        "valor": 78.0,
+        "nivel": "atencao",
+        "limite": 75.0
+      },
+      {
+        "campo": "vibracao_mms",
+        "valor": 4.72,
+        "nivel": "atencao",
+        "limite": 4.5
+      }
+    ],
+    "timestamp": "2026-11-27 03:06",
+    "evento_id": 2,
+    "evento_estado": "EM_TRATAMENTO",
+    "aguardando_atuacao_humana": false
+  },
+  {
+    "equipamento_id": "MTR-004",
+    "modelo": "ABB M2BAX 200MLA",
+    "local": "Planta B — Compressores",
+    "estado": "critico",
+    "severidade": 2,
+    "recomendacao": "Parar o motor e inspecionar rolamentos e alinhamento do eixo. Vibracao em nivel de falha iminente.",
+    "prazo": "em ate 24h",
+    "desvios": [
+      {
+        "campo": "temp_c",
+        "valor": 98.62,
+        "nivel": "critico",
+        "limite": 90.0
+      },
+      {
+        "campo": "vibracao_mms",
+        "valor": 11.74,
+        "nivel": "critico",
+        "limite": 7.1
+      },
+      {
+        "campo": "corrente_a",
+        "valor": 49.91,
+        "nivel": "atencao",
+        "limite": 46.0
+      }
+    ],
+    "timestamp": "2026-11-27 03:06",
+    "evento_id": 1,
+    "evento_estado": "ENCAMINHADO",
+    "aguardando_atuacao_humana": true
+  }
+]

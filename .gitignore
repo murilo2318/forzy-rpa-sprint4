@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.env
+*.key
+.DS_Store
+*.tmp

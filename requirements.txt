@@ -1,0 +1,4 @@
+# O pipeline usa só a biblioteca padrão do Python (3.10+).
+# Abaixo: apenas o necessário para testes e para o notebook.
+pytest>=8.0
+pandas>=2.0
